@@ -7,7 +7,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=9b4dff)](https://www.linkedin.com/in/joaoguilhermeo/)
 [![Gmail](https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=9b4dff)](mailto:jgoliveiraqm@gmail.com)
 [![Portfólio](https://img.shields.io/badge/Portfólio-0a0a0a?style=for-the-badge&logo=safari&logoColor=9b4dff)](https://jgoliveiraq.is-a.dev)
-[![Instagram](https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=9b4dff)](https://www.instagram.com/jgoliveiraq)
 
 ![Visitantes](https://komarev.com/ghpvc/?username=JGOliveiraQ&style=flat-square&color=9b4dff&label=VISITANTES)
 
