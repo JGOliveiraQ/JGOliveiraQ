@@ -1,39 +1,28 @@
 <div align="center">
-  <a href="https://www.linkedin.com/in/joaoguilhermeo/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0a0a0a?style=flat-square&logo=linkedin&logoColor=b80010"/>
-  </a>
-  &nbsp;
-  <a href="mailto:jgoliveiraqm@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-0a0a0a?style=flat-square&logo=gmail&logoColor=b80010"/>
-  </a>
-  &nbsp;
-  <a href="https://jgoliveiraq.is-a.dev" target="_blank">
-    <img src="https://img.shields.io/badge/WEBSITE-0a0a0a?style=flat-square&logo=safari&logoColor=b80010"/>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/jgoliveiraq" target="_blank">
-    <img src="https://img.shields.io/badge/INSTAGRAM-0a0a0a?style=flat-square&logo=instagram&logoColor=b80010"/>
-  </a>
+
+# João Guilherme Oliveira
+
+**Desenvolvedor Full Stack em formação · Recife/PE**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=9b4dff)](https://www.linkedin.com/in/joaoguilhermeo/)
+[![Gmail](https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=9b4dff)](mailto:jgoliveiraqm@gmail.com)
+[![Portfólio](https://img.shields.io/badge/Portfólio-0a0a0a?style=for-the-badge&logo=safari&logoColor=9b4dff)](https://jgoliveiraq.is-a.dev)
+[![Instagram](https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=9b4dff)](https://www.instagram.com/jgoliveiraq)
+
+![Visitantes](https://komarev.com/ghpvc/?username=JGOliveiraQ&style=flat-square&color=9b4dff&label=VISITANTES)
+
 </div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=JGOliveiraQ&style=flat-square&color=b80010&label=VISITANTES"/>
-</div>
-
-<br/>
 
 ---
 
-## `// 01 —` SOBRE MIM
+## `// 01 -` Sobre mim
 
 ```yaml
 name:       João Guilherme Oliveira
-location:   Recife, Pernambuco 🇧🇷
+location:   Recife, Pernambuco
 education:
-  - ADS @ Senac PE — Embarque Digital (2025–2027)
-  - Administração @ Faculdade Ouro Moderno (2026–2027)
+  - ADS @ Senac PE - Embarque Digital (2025-2027)
+  - Administração @ Faculdade Ouro Moderno (2026-2027)
 role:       IT Intern @ Agência Castelo
 focus:
   - Software Development
@@ -44,137 +33,121 @@ certifications: 10+
 open_to_work:   true
 ```
 
-<br/>
+Sou desenvolvedor full stack em formação, com foco em **aplicações web e mobile**, **APIs REST** e **automações**. Gosto de transformar problemas reais em produtos bem estruturados, com código legível, documentação clara e atenção à experiência do usuário.
+
+Atualmente estudo **Análise e Desenvolvimento de Sistemas** no Senac PE (Embarque Digital) e atuo como estagiário de TI na Agência Castelo.
 
 ---
 
-## `// 02 —` ARSENAL TECNOLÓGICO
+## `// 02 -` Stack
 
 <div align="center">
 
 **Linguagens**
 
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,html,css&perline=6&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,html,css,sql&perline=7&theme=dark" alt="Linguagens" />
+
+**Frontend & Mobile**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,expo,tailwind,vite&perline=6&theme=dark" alt="Frontend" />
+
+**Backend & Dados**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,postgres,mysql,prisma&perline=7&theme=dark" alt="Backend" />
 
 **Ferramentas & Plataformas**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,postgres&perline=6&theme=dark"/>
-
-**Explorando Ativamente**
-
-<img src="https://skillicons.dev/icons?i=docker,nodejs,react,bash&perline=4&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vercel,figma&perline=7&theme=dark" alt="Ferramentas" />
 
 </div>
-
-<br/>
 
 ---
 
-## `// 03 —` PROJETOS
+## `// 03 -` Projetos em destaque
 
-<br/>
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [**Minha Biblioteca**](https://github.com/JGOliveiraQ/minha-biblioteca-app) | App mobile de estante pessoal com CRUD completo de livros, busca, filtros e avaliações. | React Native, Expo, Node.js, Express, MongoDB |
+| [**EstocAí**](https://github.com/JGOliveiraQ/Residencia) | Sistema web de gestão de estoque com produtos, fornecedores, movimentações e relatórios. | Angular 20, Java 21, Spring Boot, JWT |
+| [**Saúde Recife**](https://github.com/JGOliveiraQ/eqp7PI-FRONTEND) | PWA de saúde com agendamentos, áreas de paciente/profissional/admin e assistente de IA. | React 19, Vite, Node.js, MongoDB, Gemini |
+| [**GMB Monitor**](https://github.com/JGOliveiraQ/gmb-monitor) | Painel multi-cliente para avaliações e posts do Google Business Profile. | Node.js, Express, Next.js, Google APIs |
+| [**Instagram Monitor**](https://github.com/JGOliveiraQ/instagram-monitor) | Monitoramento diário de métricas do Instagram com dashboard e Google Sheets. | Python, Flask, Instaloader, GitHub Actions |
+| [**Agenda da Psicóloga**](https://github.com/JGOliveiraQ/plataformapsicologia) | Agenda clínica com financeiro, pacientes e assistente em linguagem natural. | Next.js, TypeScript, Prisma, PostgreSQL |
 
-**01 — Instagram Monitor**
+### Outros projetos
 
-Sistema completo para monitoramento automático de perfis do Instagram de clientes de uma agência de marketing. Coleta seguidores e posts diariamente, processa crescimento semanal/mensal e exibe tudo num dashboard com login individualizado por cliente.
-
-- Scraping autenticado com sessão persistida
-- Roteamento via **rede Tor (SOCKS5)** com rotação automática de circuito
-- **GitHub Actions CI/CD** agendado diariamente às 11h, sem intervenção humana
-- Credenciais como **GitHub Secrets**, restauradas em runtime
-- Integração com **Google Sheets API** como banco de dados de séries temporais
-- Flask multi-tenant + API REST com análise de crescimento 7d/30d
-
-<div>
-  <img src="https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/Flask-0a0a0a?style=flat-square&logo=flask&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/Tor-0a0a0a?style=flat-square&logo=torproject&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/Google_Sheets-0a0a0a?style=flat-square&logo=google-sheets&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-0a0a0a?style=flat-square&logo=github-actions&logoColor=b80010"/>
-</div>
-
-<br/>
-
-**02 — GMB Reviews AI**
-
-Plataforma fullstack que conecta ao **Google My Business API** para gerenciar avaliações e gera respostas profissionais automaticamente com IA — rodando um LLM local, sem custo de API externa.
-
-- Autenticação via **Google OAuth2** com escopo `business.manage`
-- Backend **Node.js + Express** + frontend **Next.js** (React + TypeScript)
-- IA com **Ollama (LLaMA 3)** local — zero custo de inference
-- Prompt engineering contextualizado com nota + comentário do cliente
-
-<div>
-  <img src="https://img.shields.io/badge/Node.js-0a0a0a?style=flat-square&logo=nodedotjs&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=nextdotjs&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/Google_Business_API-0a0a0a?style=flat-square&logo=google&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/LLaMA_3-0a0a0a?style=flat-square&logo=meta&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/OAuth2-0a0a0a?style=flat-square&logo=auth0&logoColor=b80010"/>
-</div>
-
-<br/>
-
-**03 — Bigu**
-
-Solução de mobilidade urbana para a Região Metropolitana do Recife. Atuei desde o planejamento estratégico até a identidade visual e arquitetura tecnológica.
-
-<div>
-  <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-0a0a0a?style=flat-square&logoColor=b80010"/>
-  <img src="https://img.shields.io/badge/Figma-0a0a0a?style=flat-square&logo=figma&logoColor=b80010"/>
-</div>
-
-<br/>
+- [**Pokédex Explorer**](https://github.com/JGOliveiraQ/atividadecoding) — app mobile em React Native + Expo consumindo a PokeAPI.
+- [**Buscador de Anime**](https://github.com/JGOliveiraQ/buscador-anime) — PWA com Jikan/Kitsu, cache offline e geolocalização.
+- [**Portfólio**](https://github.com/JGOliveiraQ/jgoliveiraq-portfolio) — site pessoal com cena 3D em Three.js e mural de recados.
 
 ---
 
-## `// 04 —` CERTIFICAÇÕES
+## `// 04 -` Experiência
+
+**Estagiário de TI — Agência Castelo**  
+Atuação em desenvolvimento, automações e suporte a sistemas internos e projetos de clientes.
+
+**Projetos freelance**  
+Landing pages, automações de marketing e sistemas web sob medida.
+
+---
+
+## `// 05 -` Formação
+
+| Curso | Instituição | Período |
+|---|---|---|
+| Análise e Desenvolvimento de Sistemas | Senac PE — Embarque Digital | 2025–2027 |
+| Administração | Faculdade Ouro Moderno | 2026–2027 |
+
+---
+
+## `// 06 -` Certificações
 
 | Certificação | Instituição | Ano |
-|:---|:---:|:---:|
-| AI Fluency: Framework & Foundations | **Anthropic** | 2026 |
-| Agentes de IA | **Porto Digital** | 2026 |
-| Introduction to Cybersecurity | **Cisco** | 2026 |
-| Engenharia de Prompt | **Senac** | 2026 |
-| Qualidade de Software | **Senac** | 2026 |
-| Segurança da Informação | **Enap** | 2026 |
-| HTML, CSS, JavaScript & TypeScript | **Senac + Rocketseat** | 2026 |
-| CI/CD com GitHub | **Porto Digital** | 2025 |
-| Linguagem Java | **Fundação Bradesco** | 2024 |
-| Power BI | **Fundação Bradesco** | 2024 |
-
-<br/>
+|---|---|---|
+| AI Fluency: Framework & Foundations | Anthropic | 2026 |
+| Agentes de IA | Porto Digital | 2026 |
+| Introduction to Cybersecurity | Cisco | 2026 |
+| Engenharia de Prompt | Senac | 2026 |
+| Qualidade de Software | Senac | 2026 |
+| Segurança da Informação | Enap | 2026 |
+| HTML, CSS, JavaScript & TypeScript | Senac + Rocketseat | 2026 |
+| CI/CD com GitHub | Porto Digital | 2025 |
+| Linguagem Java | Fundação Bradesco | 2024 |
+| Power BI | Fundação Bradesco | 2024 |
 
 ---
 
-## `// 05 —` IDIOMAS
+## `// 07 -` Idiomas
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Português-Nativo-0a0a0a?style=flat-square"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Espanhol-Básico%2FIntermediário-0a0a0a?style=flat-square"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/English-Basic-0a0a0a?style=flat-square"/>
+
+![Português](https://img.shields.io/badge/Português-Nativo-0a0a0a?style=flat-square)
+![Espanhol](https://img.shields.io/badge/Espanhol-Básico/Intermediário-0a0a0a?style=flat-square)
+![Inglês](https://img.shields.io/badge/Inglês-Básico-0a0a0a?style=flat-square)
+
 </div>
 
-<br/>
-
 ---
 
-## `// 06 —` CONTATO
+## `// 08 -` Estatísticas
 
 <div align="center">
 
-<a href="mailto:jgoliveiraqm@gmail.com">
-  <img src="https://img.shields.io/badge/ENVIAR%20EMAIL-0a0a0a?style=for-the-badge&logo=gmail&logoColor=b80010"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/joaoguilhermeo/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=b80010"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://jgoliveiraq.is-a.dev">
-  <img src="https://img.shields.io/badge/VER%20SITE-b80010?style=for-the-badge&logo=safari&logoColor=f0f0f0"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=JGOliveiraQ&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=9b4dff&icon_color=9b4dff&text_color=f0f0f0&rank_icon=github" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JGOliveiraQ&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=9b4dff&text_color=f0f0f0" alt="Linguagens mais usadas" />
+
+</div>
+
+---
+
+## `// 09 -` Contato
+
+<div align="center">
+
+[![E-mail](https://img.shields.io/badge/Enviar_e--mail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=9b4dff)](mailto:jgoliveiraqm@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=9b4dff)](https://www.linkedin.com/in/joaoguilhermeo/)
+[![Portfólio](https://img.shields.io/badge/Ver_site-9b4dff?style=for-the-badge&logo=safari&logoColor=f0f0f0)](https://jgoliveiraq.is-a.dev)
 
 </div>
 
