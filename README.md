@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=9b4dff)](https://www.linkedin.com/in/joaoguilhermeo/)
 [![Gmail](https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=9b4dff)](mailto:jgoliveiraqm@gmail.com)
 [![Portfólio](https://img.shields.io/badge/Portfólio-0a0a0a?style=for-the-badge&logo=safari&logoColor=9b4dff)](https://jgoliveiraq.is-a.dev)
+[![Instagram](https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=9b4dff)](https://www.instagram.com/jgoliveiraq)
 
 ![Visitantes](https://komarev.com/ghpvc/?username=JGOliveiraQ&style=flat-square&color=9b4dff&label=VISITANTES)
 
@@ -69,15 +70,17 @@ Atualmente estudo **Análise e Desenvolvimento de Sistemas** no Senac PE (Embarq
 | [**Minha Biblioteca**](https://github.com/JGOliveiraQ/minha-biblioteca-app) | App mobile de estante pessoal com CRUD completo de livros, busca, filtros e avaliações. | React Native, Expo, Node.js, Express, MongoDB |
 | [**EstocAí**](https://github.com/JGOliveiraQ/Residencia) | Sistema web de gestão de estoque com produtos, fornecedores, movimentações e relatórios. | Angular 20, Java 21, Spring Boot, JWT |
 | [**Saúde Recife**](https://github.com/JGOliveiraQ/eqp7PI-FRONTEND) | PWA de saúde com agendamentos, áreas de paciente/profissional/admin e assistente de IA. | React 19, Vite, Node.js, MongoDB, Gemini |
-| [**GMB Monitor**](https://github.com/JGOliveiraQ/gmb-monitor) | Painel multi-cliente para avaliações e posts do Google Business Profile. | Node.js, Express, Next.js, Google APIs |
-| [**Instagram Monitor**](https://github.com/JGOliveiraQ/instagram-monitor) | Monitoramento diário de métricas do Instagram com dashboard e Google Sheets. | Python, Flask, Instaloader, GitHub Actions |
 | [**Agenda da Psicóloga**](https://github.com/JGOliveiraQ/plataformapsicologia) | Agenda clínica com financeiro, pacientes e assistente em linguagem natural. | Next.js, TypeScript, Prisma, PostgreSQL |
+| [**Pokédex Explorer**](https://github.com/JGOliveiraQ/atividadecoding) | App mobile em React Native + Expo consumindo a PokeAPI, com favoritos offline. | React Native, Expo, TypeScript |
+| [**Portfólio**](https://github.com/JGOliveiraQ/jgoliveiraq-portfolio) | Site pessoal com cena 3D em Three.js e mural de recados. | HTML, CSS, JavaScript, Flask |
+
+> **Projetos internos:** GMB Monitor e Instagram Monitor são ferramentas de agência que lidam com dados de clientes. O código permanece privado.
 
 ### Outros projetos
 
-- [**Pokédex Explorer**](https://github.com/JGOliveiraQ/atividadecoding) — app mobile em React Native + Expo consumindo a PokeAPI.
 - [**Buscador de Anime**](https://github.com/JGOliveiraQ/buscador-anime) — PWA com Jikan/Kitsu, cache offline e geolocalização.
-- [**Portfólio**](https://github.com/JGOliveiraQ/jgoliveiraq-portfolio) — site pessoal com cena 3D em Three.js e mural de recados.
+- [**Catálogo de Produtos**](https://github.com/JGOliveiraQ/fullstackproject-frontend) — PWA em HTML, CSS e JavaScript consumindo uma API REST.
+- [**Landing Page JG Dev**](https://github.com/JGOliveiraQ/services-lp) — página de serviços com cena 3D em Three.js.
 
 ---
 
