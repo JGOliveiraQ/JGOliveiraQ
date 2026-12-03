@@ -68,13 +68,13 @@ Atualmente estudo **Análise e Desenvolvimento de Sistemas** no Senac PE (Embarq
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [**Minha Biblioteca**](https://github.com/JGOliveiraQ/minha-biblioteca-app) | App mobile de estante pessoal com CRUD completo de livros, busca, filtros e avaliações. | React Native, Expo, Node.js, Express, MongoDB |
-| [**EstocAí**](https://github.com/JGOliveiraQ/Residencia) | Sistema web de gestão de estoque com produtos, fornecedores, movimentações e relatórios. | Angular 20, Java 21, Spring Boot, JWT |
+| [**EstocAí**](https://github.com/JGOliveiraQ/estocai) | Sistema web de gestão de estoque com produtos, fornecedores, movimentações e relatórios. | Angular 20, Java 21, Spring Boot, JWT |
 | [**Saúde Recife**](https://github.com/JGOliveiraQ/eqp7PI-FRONTEND) | PWA de saúde com agendamentos, áreas de paciente/profissional/admin e assistente de IA. | React 19, Vite, Node.js, MongoDB, Gemini |
 | [**Agenda da Psicóloga**](https://github.com/JGOliveiraQ/plataformapsicologia) | Agenda clínica com financeiro, pacientes e assistente em linguagem natural. | Next.js, TypeScript, Prisma, PostgreSQL |
-| [**Pokédex Explorer**](https://github.com/JGOliveiraQ/atividadecoding) | App mobile em React Native + Expo consumindo a PokeAPI, com favoritos offline. | React Native, Expo, TypeScript |
+| [**Pokédex Explorer**](https://github.com/JGOliveiraQ/pokedex-explorer) | App mobile em React Native + Expo consumindo a PokeAPI, com favoritos offline. | React Native, Expo, TypeScript |
 | [**Portfólio**](https://github.com/JGOliveiraQ/jgoliveiraq-portfolio) | Site pessoal com cena 3D em Three.js e mural de recados. | HTML, CSS, JavaScript, Flask |
 
-> **Projetos internos:** GMB Monitor e Instagram Monitor são ferramentas de agência que lidam com dados de clientes. O código permanece privado.
+> **Projetos de agência:** [GMB Monitor](https://github.com/JGOliveiraQ/gmb-monitor) e [Instagram Monitor](https://github.com/JGOliveiraQ/instagram-monitor) são versões públicas sanitizadas, sem dados de clientes ou credenciais.
 
 ### Outros projetos
 
