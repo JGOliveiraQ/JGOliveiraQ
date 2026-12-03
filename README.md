@@ -82,6 +82,10 @@ Atualmente estudo **Análise e Desenvolvimento de Sistemas** no Senac PE (Embarq
 - [**Catálogo de Produtos**](https://github.com/JGOliveiraQ/fullstackproject-frontend) — PWA em HTML, CSS e JavaScript consumindo uma API REST.
 - [**Landing Page JG Dev**](https://github.com/JGOliveiraQ/services-lp) — página de serviços com cena 3D em Three.js.
 
+### Em desenvolvimento
+
+- **Bigu** — solução de mobilidade urbana para a Região Metropolitana do Recife, com atuação em planejamento, identidade visual e arquitetura tecnológica.
+
 ---
 
 ## `// 04 -` Experiência
